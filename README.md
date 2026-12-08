@@ -28,3 +28,23 @@ The Energy Consumption Tracker is an Android application developed using Java an
 
 ## Purpose
 The purpose of this project was to apply Android development, Java programming and database management concepts to create a practical energy monitoring application.
+
+## Application Screenshots
+
+### Home Screen
+![Home Screen](screenshots/home%20screen.PNG)
+
+### Energy Input
+![Energy Input](screenshots/energy%20input.PNG)
+
+### Details Screen
+![Details Screen](screenshots/details%20screen.PNG)
+
+### Details Input 1
+![Details Input 1](screenshots/details%20input1.PNG)
+
+### Details Input 2
+![Details Input 2](screenshots/details%20input2.PNG)
+
+### Consumption Results
+![Consumption Results](screenshots/consumption%20results.PNG)
